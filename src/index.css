@@ -1,0 +1,23 @@
+/* Reset mínimo e tokens globais. O restante do visual dos componentes
+   vive nos próprios arquivos *.styles.js, via styled-components. */
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #101014;
+  color: #f2f0ea;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
